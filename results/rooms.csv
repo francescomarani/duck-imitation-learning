@@ -1,0 +1,5 @@
+room,used_for_training,images,accuracy,macro_f1,ducks_collected
+0,yes,4597,0.915,0.818,0.972
+1,yes,4596,0.929,0.86,0.944
+2,no,4103,0.824,0.58,0.944
+3,no,497,0.944,0.603,0.94

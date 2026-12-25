@@ -1,0 +1,4 @@
+model,test_images,accuracy,macro_f1
+Random Forest,1676,0.844,0.616
+SVM,1676,0.671,0.559
+CNN,1676,0.901,0.578
